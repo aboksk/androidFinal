@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Expense Tracker App
 
 A modern, offline Android application for tracking personal expenses. Built with Kotlin, Jetpack Compose, and Hilt.
@@ -43,3 +44,6 @@ The app follows the **MVVM (Model-View-ViewModel)** architecture pattern:
 - **Hilt**: Dependency Injection.
 - **Coroutines & Flow**: Asynchronous programming.
 - **Material 3**: Design system.
+=======
+# android_final
+>>>>>>> 5fdec911ded2c06caa778af4a962a53e8f05db93
